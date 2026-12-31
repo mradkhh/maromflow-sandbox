@@ -1,6 +1,11 @@
 {
   "baseBranch": "master",
   "entryLabel": "ready-for-agent",
-  "allowedHosts": ["registry.npmjs.org"],
-  "verify": "test -s SALOM.md || test ! -e SALOM.md"
+  "allowedHosts": [
+    "registry.npmjs.org"
+  ],
+  "verify": "test -s SALOM.md || test ! -e SALOM.md",
+  "skills": {
+    "review": ".claude/skills/house-review"
+  }
 }
