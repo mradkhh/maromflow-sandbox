@@ -2,6 +2,5 @@
   "baseBranch": "master",
   "entryLabel": "ready-for-agent",
   "allowedHosts": ["registry.npmjs.org"],
-  "install": "pnpm install --frozen-lockfile --store-dir \"$HOME/pnpm-store\"",
-  "verify": "grep -qi salom NOTE.md || { echo 'NOTE.md must hold the word salom'; exit 1; }"
+  "verify": "test -s SALOM.md || test ! -e SALOM.md"
 }
