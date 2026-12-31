@@ -6,6 +6,6 @@
   ],
   "verify": "test -s SALOM.md || test ! -e SALOM.md",
   "skills": {
-    "review": ".claude/skills/house-review"
+    "review": "tools/review.md"
   }
 }
