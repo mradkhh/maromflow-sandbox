@@ -1,1 +1,8 @@
-{ "baseBranch": "master", "entryLabel": "ready-for-agent", "allowedHosts": [] }
+{
+  "baseBranch": "master",
+  "entryLabel": "ready-for-agent",
+  "allowedHosts": ["registry.npmjs.org"],
+  "install": "pnpm install --frozen-lockfile --store-dir \"$HOME/pnpm-store\"",
+  "verify": "DATABASE_URL=postgres://test@127.0.0.1:15432/postgres pnpm test",
+  "localPorts": [15432]
+}
