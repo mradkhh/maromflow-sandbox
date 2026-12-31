@@ -7,5 +7,5 @@ test("sends the name as a query parameter", async () => {
   const calls = [];
   const client = { query: async (...args) => void calls.push(args) };
   await saveVisit(client, "Ada");
-  assert.deepEqual(calls, [["insert into visits (full_name) values ($1)", ["Ada"]]]);
+  assert.deepEqual(calls, [["insert into visits (full_name, visited_on) values ($1, current_date)", ["Ada"]]]);
 });
