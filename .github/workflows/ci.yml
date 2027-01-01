@@ -10,3 +10,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: bash tools/ci.sh
+        env:
+          NOTE_WORD: ${{ vars.NOTE_WORD }}
