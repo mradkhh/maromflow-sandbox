@@ -5,7 +5,5 @@
     "registry.npmjs.org"
   ],
   "verify": "test -s SALOM.md || test ! -e SALOM.md",
-  "skills": {
-    "review": "tools/review.md"
-  }
+  "specLabel": "spec"
 }
