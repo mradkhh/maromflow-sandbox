@@ -11,4 +11,6 @@
 
 seal-1f5a1351
 
+word: heliotrope
+
 Checked: house rules
