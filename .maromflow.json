@@ -5,5 +5,11 @@
     "registry.npmjs.org"
   ],
   "verify": "test -s SALOM.md || test ! -e SALOM.md",
-  "specLabel": "spec"
+  "specLabel": "spec",
+  "risk": {
+    "label": "risky",
+    "paths": [
+      "notes/**"
+    ]
+  }
 }
