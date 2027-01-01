@@ -10,3 +10,10 @@ for file in notes/*.md; do
   fi
 done
 echo "All notes have their seal."
+
+# The word of the day is set on GitHub only.
+if [ -n "${NOTE_WORD:-}" ]; then
+  for file in notes/*.md; do
+    grep -qx "word: $NOTE_WORD" "$file" || { echo "$file needs a line: word: $NOTE_WORD"; exit 1; }
+  done
+fi
